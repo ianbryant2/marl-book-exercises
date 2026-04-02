@@ -143,7 +143,7 @@ python utils/postprocessing/plot_runs.py --source path/to/deep_marl_data/rware_t
 You can also have a look at the videos of the agents' rollouts stored throughout training! These can be found in the `videos` directory of the respective training run, or you can load the checkpoints of models at certain points of training and generate videos of their rollouts by running the following command:
 
 ```bash
-python eval.py path=path/to/deep_marl_data/rware_tiny-4ag/... env.name="lbforaging:Foraging-8x8-3p-2f-v3" env.time_limit=50
+python eval.py path=path/to/deep_marl_data/rware_tiny-4ag/... 
 ```
 with the path pointing to the run directory of the training run you want to evaluate. By default, this will load the last checkpoint of the training run and generate a video of the agents' rollouts. You can also specify the checkpoint to load by adding the `load_step` argument to the command with the respective timestep the checkpoint is from (you can check the `checkpoints` directory of a run to see all available checkpoints).
 
